@@ -14,6 +14,10 @@ All notable changes to this project are documented here. The format follows
   different release of this repo; this Containerfile sets no `version` label of
   its own, so nothing changes here.
 
+### Fixed
+
+- `.sdlc/bin/sdlc` is sdlc's current bootstrap again: cosign comes from Red Hat's hardened image on registry.access.redhat.com, never ghcr.io (a2130).
+
 ## [1.0.1] - 2026-11-11
 
 ### Fixed
